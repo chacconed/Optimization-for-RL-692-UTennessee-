@@ -1,6 +1,6 @@
 # Optimization-for-RL-692-UTennessee-
 Repository for the course project: Optimization for RL (IE692)
-# Policy Mirror Descent for Simplified Blackjack, GridWorld, and Quantum Error Correction
+# Policy Mirror Descent for Simplified Blackjack, GridWorld, with an application example in Quantum Error Correction
 
 **IE 692: Optimization for Reinforcement Learning, University of Tennessee, Knoxville (Fall 2026)**
 Team: Jishnu Mahmud, Raiyan Basher, Raisa Mashtura
